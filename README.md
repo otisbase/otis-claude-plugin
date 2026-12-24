@@ -6,6 +6,23 @@ Free business records through your AI: clients, work, expenses, invoices, paymen
 
 This is the Otis plugin for Claude, Cowork and Claude Code. It bundles the remote Otis MCP connection with a menu skill and nine workflow skills, so the assistant knows how to run each job step by step. It runs no local backend, model inference, hooks or shell scripts; records stay in the Otis service, stored in the EU on Cloudflare.
 
+## What's new
+
+### 1.3.0 · 22 December 2026 · Reports drawn in squares
+
+Revenue, expenses, profit, AI usage, tax and overdue invoices by age now have the same squares and client colours as the other cards.
+
+- Ask what you invoiced and see each month as a block of squares, stacked by client, with its amount above. The card says what one square is worth, and a switch shows what you were paid instead.
+- Expenses, profit, AI usage and tax show one square a day, with the amount for each month or quarter above its weeks.
+- Ask how late everyone is and see each open invoice on the day it was due, with a column for each age.
+- Point at a client to see their squares, and at a month or a day to see what is in it.
+- Tax figures show only when you charge tax, and the revenue card says when payments were for older invoices.
+- Clients you bill without hours now get their own colour on every card.
+- Very large amounts, amounts under a dollar and long client names fit on small cards. A shortened amount shows in full when you point at it.
+- Asking for a report whose first day is after its last day now says so, instead of answering with zeros.
+
+Every release: [CHANGELOG.md](CHANGELOG.md) and [otisbase.com/changelog](https://otisbase.com/changelog). Watch this repository's releases to hear about new versions.
+
 ## Install
 
 ### Claude Code
@@ -19,7 +36,7 @@ Or in one step inside Claude Code: `/plugin install otis --marketplace otisbase/
 
 ### Claude and Cowork
 
-Download `otis-claude-0.4.0.zip` from the [latest release](https://github.com/otisbase/otis-claude-plugin/releases/latest), upload it under Customize, Plugins, and connect Otis.
+Download `otis-claude-1.3.0.zip` from the [latest release](https://github.com/otisbase/otis-claude-plugin/releases/latest), upload it under Customize, Plugins, and connect Otis.
 
 Full steps for every assistant are on [How to install](https://otisbase.com/connect). Sign-in uses an email code in your browser.
 
@@ -56,7 +73,7 @@ Choosing a skill never approves an action: issuing an invoice still needs your e
 | --- | --- |
 | Claude, Cowork and Claude Code | [otisbase/otis-claude-plugin](https://github.com/otisbase/otis-claude-plugin) |
 | ChatGPT and Codex | [otisbase/otis-openai-plugin](https://github.com/otisbase/otis-openai-plugin) |
-| Grok Bot, Grok Build and Cursor | [otisbase/otis-grok-plugin](https://github.com/otisbase/otis-grok-plugin) |
+| Grok Bot and Grok Build | [otisbase/otis-grok-plugin](https://github.com/otisbase/otis-grok-plugin) |
 | GitHub Copilot, VS Code, Kiro, Perplexity and other agents that read Agent Plugins 1.0 or Agent Skills | [otisbase/otis-agent-plugin](https://github.com/otisbase/otis-agent-plugin) |
 
 ## Links
